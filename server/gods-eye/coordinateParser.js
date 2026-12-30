@@ -18,6 +18,7 @@ function readComponent(text) {
   const letter = (before || after || "").toUpperCase();
   const value = Number(digits);
   if (!Number.isFinite(value) || (letter && /^[+-]/.test(digits))) return null;
+  if (!letter) return { value, axis: null };
   const magnitude = Math.abs(value);
   return {
     value: letter === "S" || letter === "W" ? -magnitude : magnitude,

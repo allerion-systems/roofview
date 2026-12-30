@@ -6,6 +6,7 @@ import { defineConfig } from 'vite';
 
 const root = path.dirname(fileURLToPath(import.meta.url));
 const port = Number(process.env.PORT || 5173);
+const apiPort = Number(process.env.API_PORT || 4178);
 
 export default defineConfig({
   base: process.env.BASE_PATH || '/',
@@ -24,7 +25,7 @@ export default defineConfig({
     strictPort: false,
     host: '0.0.0.0',
     allowedHosts: true,
-    proxy: { '/api': process.env.API_SERVER_ORIGIN || 'http://localhost:4178' },
+    proxy: { '/api': process.env.API_SERVER_ORIGIN || `http://localhost:${apiPort}` },
   },
   preview: { port, host: '0.0.0.0', allowedHosts: true },
 });

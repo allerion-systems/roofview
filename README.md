@@ -32,7 +32,7 @@ npm run build
 npm start
 ```
 
-The server listens on `PORT` (default `4178`). `npm run dev` starts the API on `4178` and the Vite site on `5173`. Set `PORT` for the web app and `API_PORT` for the API if your environment assigns ports. No credentials or `.env` file are needed.
+`npm test` runs the coordinate parser tests. The API uses `API_PORT` (default `4178`); the website uses `PORT` (default `5173` in development). `npm start` serves the built website and API together; its default port is `4178`. No credentials or `.env` file are needed.
 
 The GitHub repository contains only RoofView. It does not include the separate _/\\_ Storm Claim product.
 

@@ -4,9 +4,9 @@ import { fileURLToPath } from "node:url";
 import { parseCoordinateQuery } from "./gods-eye/coordinateParser.js";
 
 const app = express();
-const port = Number(process.env.PORT || 4178);
+const port = Number(process.env.API_PORT || process.env.PORT || 4178);
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const publicDir = path.join(root, "dist");
+const publicDir = path.join(root, "dist/public");
 const size = 960;
 const groundFeet = 600;
 

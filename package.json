@@ -6,6 +6,7 @@
     "dev": "concurrently --kill-others -n API,WEB \"node server/index.mjs\" \"vite --config vite.config.ts --host 0.0.0.0\"",
     "build": "vite build --config vite.config.ts",
     "start": "node server/index.mjs",
+    "test": "node --test server/gods-eye/*.test.js",
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "devDependencies": {
